@@ -674,6 +674,7 @@ dd {
     content: "";
     position: absolute;
     bottom: 0;
+    left: 0;
     width: 230px;
     height: 230px;
     border-radius: 50%;
@@ -684,6 +685,7 @@ dd {
 .pop .portrait {
     position: absolute;
     bottom: 0;
+    left: 0;
     width: 230px;
     height: 290px;
     border: 0;
