@@ -862,3 +862,6 @@ dd {
 #designs.open .more::before {
     display: none;
 }
+
+.message input { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--text); font: inherit; }
+.message .status { margin: 0; }

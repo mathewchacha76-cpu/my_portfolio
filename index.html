@@ -275,11 +275,14 @@
             <h2>Contact</h2>
             <div>
                 <p>Have a question, project idea or opportunity? I would be glad to hear from you.</p>
-                <form class="message"
-                    onsubmit="location.href='mailto:mathewchacha76@gmail.com?subject=Message from your portfolio&body='+encodeURIComponent(this.message.value);return false">
-                    <label for="message">Send a message via email</label>
+                <form class="message" action="https://formspree.io/f/myejblvl" method="POST"
+                    onsubmit="event.preventDefault();var f=this,s=f.querySelector('.status'),b=f.querySelector('button');b.disabled=true;s.textContent='Sending…';fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;f.reset();s.textContent='✓ Message sent. Thank you!'}).catch(function(){s.textContent='Message not sent. Please use the Email me button.'}).finally(function(){b.disabled=false})">
+                    <label for="email">Your email</label>
+                    <input type="email" id="email" name="email" placeholder="So I can reply" required>
+                    <label for="message">Your message</label>
                     <textarea id="message" name="message" rows="3" placeholder="Write your message" required></textarea>
                     <button type="submit" class="button">Send message</button>
+                    <p class="status" role="status"></p>
                 </form>
                 <div class="actions">
                     <a href="mailto:mathewchacha76@gmail.com" class="button">Email me</a>
