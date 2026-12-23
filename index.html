@@ -40,9 +40,24 @@
                 <div class="screen">
                     <h1>I learn, build and test <em>machine learning.</em></h1>
                     <div class="intro">
-                        <img src="images/profile.jpeg" alt="Mathew Chacha Profile Picture" class="portrait">
-                        <p><strong>Software Engineering student based in Kenya.</strong><br>Working towards a career as an AI/ML engineer.</p>
+                        <div class="pop">
+                            <img src="images/profile.png" alt="Mathew Chacha Profile Picture" class="portrait"
+                                onerror="this.onerror=null;this.src='images/profile.jpeg';this.parentNode.classList.add('plain')">
+                        </div>
+                        <div>
+                            <p><strong>Software Engineering student at Multimedia University of Kenya.</strong></p>
+                            <p>I am working towards a career as an AI/ML engineer. I mainly use Python, and I learn best by turning what I study into small projects, from predicting house prices to sorting data with classification models.</p>
+                            <p>This site keeps track of what I have built, what I have completed and what I am learning next.</p>
+                        </div>
                     </div>
+                    <ul class="tech">
+                        <li><img src="icons/python.svg" alt="Python logo">Python</li>
+                        <li><img src="icons/numpy.svg" alt="NumPy logo">NumPy</li>
+                        <li><img src="icons/pandas.svg" alt="Pandas logo">Pandas</li>
+                        <li><img src="icons/scikitlearn.svg" alt="Scikit-learn logo">Scikit-learn</li>
+                        <li><img src="icons/tensorflow.svg" alt="TensorFlow logo">TensorFlow</li>
+                        <li><img src="icons/kalilinux.svg" alt="Kali Linux logo">Kali Linux</li>
+                    </ul>
                     <a href="#projects" class="down" aria-label="See my projects">↓</a>
                 </div>
             </div>
@@ -57,7 +72,7 @@
                         <h3>House price prediction</h3>
                         <p>I used Decision Tree Regression to predict house prices, then improved the model with Random Forest.</p>
                         <p class="meta">Python, Pandas, Scikit-learn</p>
-                        <a href="#" class="text-link" target="_blank">View project</a>
+                        <a href="#" class="chip" target="_blank">View project</a>
                     </div>
                 </article>
                 <article class="project">
@@ -66,7 +81,7 @@
                         <h3>Classification models</h3>
                         <p>Hands-on practice with classification algorithms and how models sort data into categories.</p>
                         <p class="meta">Python, Pandas, Scikit-learn</p>
-                        <a href="#" class="text-link" target="_blank">View project</a>
+                        <a href="#" class="chip" target="_blank">View project</a>
                     </div>
                 </article>
                 <article class="project">
@@ -75,7 +90,7 @@
                         <h3>Linear regression</h3>
                         <p>Training, predicting and evaluating with one of the core supervised learning methods.</p>
                         <p class="meta">Python, NumPy, Pandas, Scikit-learn</p>
-                        <a href="#" class="text-link" target="_blank">View project</a>
+                        <a href="#" class="chip" target="_blank">View project</a>
                     </div>
                 </article>
                 <article class="project">
@@ -84,9 +99,13 @@
                         <h3>Parking management system</h3>
                         <p>An individual class assignment: a system for managing parking operations.</p>
                         <p class="meta">Software engineering, programming</p>
-                        <a href="#" class="text-link" target="_blank">View project</a>
+                        <a href="#" class="chip" target="_blank">View project</a>
                     </div>
                 </article>
+            </div>
+            <div class="more">
+                <button type="button" class="chip" aria-expanded="false"
+                    onclick="var open=this.closest('section').classList.toggle('open');this.setAttribute('aria-expanded',open);this.textContent=open?'Show fewer projects ▴':'View more projects ▾'">View more projects ▾</button>
             </div>
         </section>
 
@@ -121,7 +140,7 @@
                         <p>Programming fundamentals, with practice problems from LeetCode.</p>
                         <p class="meta">Kaggle, 2026</p>
                     </div>
-                    <a href="certifications/intro_to_programming.png" class="text-link" target="_blank" rel="noopener noreferrer">View certificate</a>
+                    <a href="certifications/intro_to_programming.png" class="chip" target="_blank" rel="noopener noreferrer">View certificate</a>
                 </li>
                 <li>
                     <div>
@@ -129,7 +148,7 @@
                         <p>Syntax, functions, libraries and object-oriented programming.</p>
                         <p class="meta">Kaggle, 2026</p>
                     </div>
-                    <a href="certifications/Python.png" class="text-link" target="_blank" rel="noopener noreferrer">View certificate</a>
+                    <a href="certifications/Python.png" class="chip" target="_blank" rel="noopener noreferrer">View certificate</a>
                 </li>
                 <li>
                     <div>
@@ -137,7 +156,7 @@
                         <p>Core machine learning concepts, applied in my own projects.</p>
                         <p class="meta">Kaggle, 2026</p>
                     </div>
-                    <a href="certifications/Intro-to-Machine-Learning.png" class="text-link" target="_blank" rel="noopener noreferrer">View certificate</a>
+                    <a href="certifications/Intro-to-Machine-Learning.png" class="chip" target="_blank" rel="noopener noreferrer">View certificate</a>
                 </li>
             </ul>
         </section>
@@ -182,10 +201,16 @@
             <h2>Contact</h2>
             <div>
                 <p>Have a question, project idea or opportunity? I would be glad to hear from you.</p>
+                <form class="message" onsubmit="location.href='mailto:mathewchacha76@gmail.com?subject=Message from your portfolio&body='+encodeURIComponent(this.message.value);return false">
+                    <label for="message">Send a message via email</label>
+                    <textarea id="message" name="message" rows="3" placeholder="Write your message" required></textarea>
+                    <button type="submit" class="button">Send message</button>
+                </form>
                 <div class="actions">
                     <a href="mailto:mathewchacha76@gmail.com" class="button">Email me</a>
                     <a href="https://github.com/mathewchacha76-cpu" class="button outline" target="_blank" rel="noopener noreferrer">GitHub</a>
                     <a href="https://www.linkedin.com/in/mathew-chacha-57b24b38b" class="button outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://wa.me/254795418805" class="button outline" target="_blank" rel="noopener noreferrer">WhatsApp</a>
                 </div>
             </div>
         </section>
