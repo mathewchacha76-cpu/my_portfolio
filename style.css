@@ -796,6 +796,7 @@ dd {
     position: relative;
     font-family: inherit;
     cursor: pointer;
+    top: 25px;
 }
 
 #projects.open .more {
