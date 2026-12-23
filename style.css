@@ -835,3 +835,30 @@ dd {
         grid-column: 1;
     }
 }
+
+/* Show whole flyers without cropping */
+#designs .project>a {
+    display: block;
+}
+
+#designs .project img {
+    display: block;
+    width: 100%;
+    height: 325px;
+    aspect-ratio: 4 / 5;
+    object-fit: contain;
+    background: #0f0f10;
+}
+
+/* Show three designs, then fade */
+#designs:not(.open) .project:nth-child(n+4) {
+    display: none;
+}
+
+#designs.open .more {
+    height: 56px;
+}
+
+#designs.open .more::before {
+    display: none;
+}
