@@ -808,3 +808,30 @@ dd {
 #projects.open .more::before {
     display: none;
 }
+
+/* Show three certificates, then fade */
+#certifications:not(.open) li:nth-child(n+4) {
+    display: none;
+}
+
+#certifications .more {
+    grid-column: 2;
+}
+
+#certifications .more .chip {
+    align-self: flex-start;
+}
+
+#certifications.open .more {
+    height: 56px;
+}
+
+#certifications.open .more::before {
+    display: none;
+}
+
+@media (max-width: 760px) {
+    #certifications .more {
+        grid-column: 1;
+    }
+}
