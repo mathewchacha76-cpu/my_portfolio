@@ -868,8 +868,8 @@ dd {
 
 /* Showproof card */
 .proof-card {
-    grid-column: 1 / -1;    /* starts under "About me", spans both columns */
-    width: 96%;             /* stops just short of the right side */
+    grid-column: 1 / -1;
+    width: 100%;
     padding: 18px 20px;
     border: 1px solid var(--line);
     border-radius: 12px;
@@ -883,5 +883,9 @@ dd {
 .proof-card .chip {
     display: block;
     width: max-content;
-    margin-left: auto;    /* pushes the button to the right */
+    margin-left: auto;
+}
+
+#about > div:not(.proof-card) p {
+    text-align: justify;
 }
