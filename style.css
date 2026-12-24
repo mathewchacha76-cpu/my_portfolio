@@ -865,3 +865,23 @@ dd {
 
 .message input { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--text); font: inherit; }
 .message .status { margin: 0; }
+
+/* Showproof card */
+.proof-card {
+    grid-column: 1 / -1;    /* starts under "About me", spans both columns */
+    width: 96%;             /* stops just short of the right side */
+    padding: 18px 20px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: #1f1f22;
+}
+
+.proof-card p {
+    margin: 6px 0 12px;
+}
+
+.proof-card .chip {
+    display: block;
+    width: max-content;
+    margin-left: auto;    /* pushes the button to the right */
+}
