@@ -889,3 +889,36 @@ dd {
 #about > div:not(.proof-card) p {
     text-align: justify;
 }
+
+/* Phones only: menu stays at the top while scrolling */
+@media (max-width: 760px) {
+    header,
+    .navbar {
+        display: contents;
+    }
+
+    .brand {
+        justify-content: center;
+        padding: 12px 0;
+    }
+
+    .pill {
+        position: sticky;
+        top: 8px;
+        z-index: 10;
+        justify-content: space-between;
+        width: max-content;
+        max-width: calc(100% - 16px);
+        margin: 0 auto 12px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, .7);
+    }
+
+    .pill a {
+        padding: 6px 8px;
+        font-size: .8rem;
+    }
+
+    html {
+        scroll-padding-top: 64px;
+    }
+}
